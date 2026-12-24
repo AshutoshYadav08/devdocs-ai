@@ -5,7 +5,7 @@ from vector_store import VectorStore
 from retriever import Retriever
 from hybrid_retriever import HybridRetriever
 
-from config import (
+from app_core.config import (
     EMBEDDING_DIMENSION,
     COLLECTION_NAME,
     SCORE_THRESHOLD

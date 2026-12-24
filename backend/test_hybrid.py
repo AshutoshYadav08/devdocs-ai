@@ -2,7 +2,7 @@ from embeddings import EmbeddingModel
 from vector_store import VectorStore
 from hybrid_retriever import HybridRetriever
 
-from config import (
+from app_core.config import (
     EMBEDDING_DIMENSION,
     COLLECTION_NAME
 )

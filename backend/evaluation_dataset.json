@@ -1,26 +1,69 @@
 [
     {
         "question": "What database is used by the Contest Compiler?",
-        "expected_sources": ["database.txt"]
+        "expected_sources": [
+            "database.txt"
+        ],
+        "answerable": true
     },
     {
         "question": "How is authentication handled?",
-        "expected_sources": ["authentication.txt"]
+        "expected_sources": [
+            "authentication.txt",
+            "architecture.txt"
+        ],
+        "answerable": true
     },
     {
         "question": "What is Redis used for?",
-        "expected_sources": ["database.txt", "architecture.txt"]
+        "expected_sources": [
+            "database.txt",
+            "architecture.txt"
+        ],
+        "answerable": true
     },
     {
         "question": "How are code submissions executed?",
-        "expected_sources": ["architecture.txt", "judge0.txt"]
+        "expected_sources": [
+            "judge0.txt",
+            "architecture.txt"
+        ],
+        "answerable": true
     },
     {
         "question": "Which service executes submitted code?",
-        "expected_sources": ["judge0.txt", "architecture.txt"]
+        "expected_sources": [
+            "judge0.txt",
+            "architecture.txt"
+        ],
+        "answerable": true
     },
     {
         "question": "How is the leaderboard updated?",
-        "expected_sources": ["architecture.txt", "judge0.txt"]
+        "expected_sources": [
+            "architecture.txt",
+            "judge0.txt"
+        ],
+        "answerable": true
+    },
+    {
+        "question": "What cloud provider hosts the PostgreSQL database?",
+        "expected_sources": [],
+        "answerable": false
+    },
+    {
+        "question": "How many users are currently registered on the platform?",
+        "expected_sources": [],
+        "answerable": false
+    },
+    {
+        "question": "What is the monthly cost of running the Contest Compiler?",
+        "expected_sources": [],
+        "answerable": false
+    },
+    {
+        "question": "Which operating system does the backend server use?",
+        "expected_sources": [],
+        "answerable": false
     }
 ]

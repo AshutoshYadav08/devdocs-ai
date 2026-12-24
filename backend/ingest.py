@@ -6,7 +6,7 @@ from embeddings import EmbeddingModel
 from vector_store import VectorStore
 from id_generator import generate_chunk_id
 
-from config import (
+from app_core.config import (
     EMBEDDING_DIMENSION,
     COLLECTION_NAME,
     CHUNK_SIZE
